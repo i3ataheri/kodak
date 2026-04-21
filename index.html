@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دنیای کودک</title>
+
+  <!-- فونت‌های گوگل -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #c8f1ff, #ffe6f5, #fff4c8);
+      overflow-x: hidden;
+      color: #444;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    header {
+      padding: 30px 20px 60px;
+      text-align: center;
+      position: relative;
+    }
+
+    .sun {
+      position: absolute;
+      top: 20px;
+      left: 30px;
+      font-size: 60px;
+      animation: float 3s infinite ease-in-out;
+    }
+
+    .cloud {
+      position: absolute;
+      top: 80px;
+      right: 40px;
+      font-size: 50px;
+      animation: float 4s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      background: rgba(255,255,255,0.9);
+      border-radius: 40px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      border: 5px solid #ffd1e8;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    nav a:nth-child(1) { background: #ff7ab6; }
+    nav a:nth-child(2) { background: #68c8ff; }
+    nav a:nth-child(3) { background: #ffd24d; }
+    nav a:nth-child(4) { background: #9d7cff; }
+
+    nav a:hover {
+      transform: scale(1.08);
+    }
+
+    h1 {
+      font-size: 52px;
+      color: #8d58ff;
+      margin-bottom: 20px;
+      font-family: 'Rubik', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 20px;
+      line-height: 2;
+      max-width: 700px;
+      margin: auto;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .buttons button {
+      border: none;
+      padding: 15px 30px;
+      border-radius: 40px;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    .buttons button:first-child {
+      background: #ff6aa8;
+    }
+
+    .buttons button:last-child {
+      background: #ffbf2f;
+    }
+
+    .buttons button:hover {
+      transform: scale(1.08);
+    }
+
+    .cards {
+      max-width: 1100px;
+      margin: 60px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 30px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card .icon {
+      font-size: 60px;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      color: #7a54f9;
+      margin-bottom: 12px;
+      font-size: 28px;
+      font-family: 'Rubik', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+    }
+
+    .card p {
+      line-height: 1.9;
+      font-size: 17px;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    .story-section {
+      max-width: 1100px;
+      margin: 30px auto 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 0 20px;
+    }
+
+    .box {
+      border-radius: 35px;
+      padding: 30px;
+      color: #444;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    .story {
+      background: linear-gradient(to bottom left, #d4f2ff, #b8dfff);
+    }
+
+    .craft {
+      background: linear-gradient(to bottom left, #ffd7ec, #fff0b8);
+    }
+
+    .box h3 {
+      font-size: 32px;
+      margin: 15px 0;
+      color: #ff5d9e;
+      font-family: 'Rubik', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+    }
+
+    .box p {
+      line-height: 2;
+      font-size: 18px;
+    }
+
+    .box button {
+      margin-top: 20px;
+      border: none;
+      background: #ff5d9e;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 17px;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    .subscribe {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      border-radius: 40px;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+      border: 4px solid #ffe57c;
+    }
+
+    .subscribe h2 {
+      color: #ffbf2f;
+      font-size: 40px;
+      margin: 15px 0;
+      font-family: 'Rubik', 'Vazirmatn', sans-serif;
+      font-weight: 800;
+    }
+
+    .subscribe p {
+      line-height: 2;
+      margin-bottom: 25px;
+      font-size: 18px;
+    }
+
+    .subscribe form {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .subscribe input {
+      padding: 15px 20px;
+      border: 3px solid #ffd1e8;
+      border-radius: 30px;
+      min-width: 260px;
+      font-size: 17px;
+      text-align: center;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    .subscribe button {
+      border: none;
+      background: #8d58ff;
+      color: white;
+      padding: 15px 28px;
+      border-radius: 30px;
+      font-size: 18px;
+      cursor: pointer;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    footer {
+      margin-top: 60px;
+      background: #8d58ff;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      font-size: 18px;
+      font-family: 'Vazirmatn', sans-serif;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 38px;
+      }
+
+      .hero {
+        padding: 25px;
+      }
+
+      .hero p,
+      .card p,
+      .box p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="sun">🌞</div>
+    <div class="cloud">☁️</div>
+
+    <div class="hero">
+      <nav>
+        <a href="#">خانه</a>
+        <a href="#">داستان‌ها</a>
+        <a href="#">بازی‌ها</a>
+        <a href="#">تماس</a>
+      </nav>
+
+      <h1>به دنیای رنگارنگ کودک خوش آمدی 🎈</h1>
+      <p>
+        اینجا جایی برای بازی، یادگیری، داستان، شعر و آشنایی با چیزهای دوست‌داشتنی است.
+        همه چیز با رنگ‌های شاد و مناسب کودکان طراحی شده است.
+      </p>
+
+      <div class="buttons">
+        <button>شروع بازی 🎮</button>
+        <button>خواندن داستان 📖</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <div class="icon">🌈</div>
+      <h2>رنگ‌ها و شادی</h2>
+      <p>با رنگ‌های شاد آشنا شو و نقاشی‌های قشنگ بکش.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🐼</div>
+      <h2>حیوانات</h2>
+      <p>درباره حیوانات مختلف و محل زندگی آن‌ها یاد بگیر.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📚</div>
+      <h2>داستان کودکانه</h2>
+      <p>هر روز یک داستان کوتاه و شیرین برای قبل از خواب.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧩</div>
+      <h2>بازی و سرگرمی</h2>
+      <p>پازل و بازی‌های ساده و سرگرم‌کننده برای کودکان.</p>
+    </div>
+  </section>
+
+  <section class="story-section">
+    <div class="box story">
+      <div style="font-size:60px">📖</div>
+      <h3>داستان امروز</h3>
+      <p>
+        خرگوش کوچولو به همه دوستانش کمک کرد و فهمید که مهربانی چقدر قشنگ است.
+      </p>
+    </div>
+
+    <div class="box craft">
+      <div style="font-size:60px">🎨</div>
+      <h3>کاردستی امروز</h3>
+      <p>
+        با کاغذ رنگی و قیچی یک پروانه خوشگل بساز و آن را با رنگ‌های شاد تزیین کن.
+      </p>
+      <button>آموزش کاردستی ✂️</button>
+    </div>
+  </section>
+
+  <section class="subscribe">
+    <div style="font-size:60px">💌</div>
+    <h2>عضو دنیای کودک شو</h2>
+    <p>
+      هر هفته داستان، شعر و بازی‌های جدید برایت می‌آید.
+    </p>
+
+    <form>
+      <input type="text" placeholder="اسم کوچولوی تو">
+      <button type="submit">عضویت ⭐</button>
+    </form>
+  </section>
+
+  <footer>
+    🌙 برای کودکان با عشق ساخته شده است ✨
+  </footer>
+</body>
+</html>
